@@ -74,3 +74,4 @@ if(ENABLE_QT)
         message(WARNING "No GUI source found in src/apps; skipping render-gui.")
     endif()
 endif()
+
