@@ -1,5 +1,6 @@
 #pragma once
-#include "Mesh.h"
 #include <string>
 
-bool loadOBJ(const std::string &path, Mesh &out);
+#include "Mesh.h"
+
+bool loadOBJ(const std::string& path, Mesh& out);
